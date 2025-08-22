@@ -1,0 +1,14 @@
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.csprojResolveAssemblyReference.cache
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\obj\Debug\calculadora_da_miku.MainForm.resources
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.csproj.GenerateResource.Cache
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\bin\Debug\calculadora da miku.exe
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\bin\Debug\calculadora da miku.pdb
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.exe
+C:\Users\Alunos\Documents\SharpDevelop Projects\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.pdb
+E:\projetos pessoais\calculadora da miku\calculadora da miku\bin\Debug\calculadora da miku.exe
+E:\projetos pessoais\calculadora da miku\calculadora da miku\bin\Debug\calculadora da miku.pdb
+E:\projetos pessoais\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.csprojResolveAssemblyReference.cache
+E:\projetos pessoais\calculadora da miku\calculadora da miku\obj\Debug\calculadora_da_miku.MainForm.resources
+E:\projetos pessoais\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.csproj.GenerateResource.Cache
+E:\projetos pessoais\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.exe
+E:\projetos pessoais\calculadora da miku\calculadora da miku\obj\Debug\calculadora da miku.pdb
